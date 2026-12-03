@@ -8,8 +8,10 @@ All programs are written in standard **C99** and compiled on **Ubuntu Linux (WSL
 ```bash
 gcc -Wall -Wextra -std=c99 path/to/file.c -o output
 ./output
+```
 
 ## Contents
 - **`chapter_3_formatted_input_output/`** — `printf` and `scanf` conversion specifications, escape sequences, and input formatting.
 - **`Chapter_4_Expressions/`** — Arithmetic, assignment, and increment/decrement operators, operator precedence, and expression evaluation.
 - **`chapter_5_selection_statements/`** — Relational and logical operators, short-circuit evaluation, cascaded `if-else`, and `switch` statements.
+
